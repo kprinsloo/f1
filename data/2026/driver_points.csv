@@ -421,7 +421,7 @@ round,driverId,constructorId,racePoints,sprintPoints,points,racePos,sprintPos,cu
 19,pierre-gasly,alpine,0,0,0,17,,42,10,True,9,9,,False,2,22.833,45.798
 19,arvid-lindblad,racing-bulls,0,0,0,DNF,,38,11,True,8,8,Collision,False,1,22.823,22.823
 19,oliver-bearman,haas,0,0,0,DNF,,23,13,True,14,14,Collision damage,False,1,22.59,22.59
-19,valtteri-bottas,cadillac,0,0,0,DNF,,0,23,True,21,21,Accident,False,1,26.712,26.712
+19,valtteri-bottas,cadillac,0,0,0,DNF,,0,23,True,21,21,Suspension,False,1,26.712,26.712
 19,lance-stroll,aston-martin,0,0,0,DNF,,0,22,True,19,19,Engine,False,1,27.18,27.18
 19,fernando-alonso,aston-martin,0,0,0,DNF,,7,17,True,17,17,Engine,False,1,23.958,23.958
 19,esteban-ocon,,0,0,0,,,7,16,False,,,,False,0,,
@@ -476,3 +476,28 @@ round,driverId,constructorId,racePoints,sprintPoints,points,racePos,sprintPos,cu
 21,esteban-ocon,,0,0,0,,,7,17,False,,,,False,0,,
 21,yuki-tsunoda,,0,0,0,,,1,20,False,,,,False,0,,
 21,ryo-hirakawa,,0,0,0,,,1,21,False,,,,False,0,,
+22,kimi-antonelli,mercedes,25,0,25,1,,427,1,True,2,2,,True,2,27.95,62.164
+22,george-russell,mercedes,18,0,18,2,,282,3,True,1,1,,False,2,28.955,64.855
+22,oscar-piastri,mclaren,15,0,15,3,,182,7,True,4,4,,False,2,28.123,56.424
+22,max-verstappen,red-bull,12,0,12,4,,316,2,True,6,6,,False,2,28.29,56.881
+22,lando-norris,mclaren,10,0,10,5,,274,5,True,3,3,,False,2,27.881,56.134
+22,lewis-hamilton,ferrari,8,0,8,6,,275,4,True,9,9,,False,2,28.277,56.564
+22,charles-leclerc,ferrari,6,0,6,7,,256,6,True,7,7,,False,2,28.497,66.567
+22,isack-hadjar,red-bull,4,0,4,8,,126,8,True,5,5,,False,2,31.182,71.8
+22,liam-lawson,racing-bulls,2,0,2,9,,91,9,True,10,10,,False,2,28.244,56.889
+22,gabriel-bortoleto,audi,1,0,1,10,,15,14,True,13,13,,False,2,27.823,58.609
+22,oliver-bearman,haas,0,0,0,11,,23,13,True,11,11,,False,2,28.636,57.289
+22,nico-hulkenberg,audi,0,0,0,12,,14,15,True,16,15,,False,2,27.917,55.965
+22,franco-colapinto,alpine,0,0,0,13,,35,12,True,14,14,,False,2,28.63,63.152
+22,pierre-gasly,alpine,0,0,0,14,,52,10,True,12,12,,False,2,28.851,58.23
+22,carlos-sainz-jr,williams,0,0,0,15,,11,16,True,17,16,,False,2,28.481,57.032
+22,rafael-camara,haas,0,0,0,16,,0,25,True,15,18,,False,2,29.996,61.107
+22,alexander-albon,williams,0,0,0,17,,5,19,True,18,17,,False,2,28.046,67.708
+22,sergio-perez,cadillac,0,0,0,18,,0,24,True,22,22,,False,2,29.462,60.411
+22,valtteri-bottas,cadillac,0,0,0,19,,0,23,True,21,21,,False,2,28.748,59.189
+22,fernando-alonso,aston-martin,0,0,0,DNF,,7,18,True,19,19,Battery,False,1,28.504,28.504
+22,lance-stroll,aston-martin,0,0,0,DNF,,0,22,True,20,20,Injury,False,2,38.503,117.515
+22,arvid-lindblad,racing-bulls,0,0,0,DNF,,38,11,True,8,8,Collision damage,False,0,,
+22,esteban-ocon,,0,0,0,,,7,17,False,,,,False,0,,
+22,yuki-tsunoda,,0,0,0,,,1,20,False,,,,False,0,,
+22,ryo-hirakawa,,0,0,0,,,1,21,False,,,,False,0,,
